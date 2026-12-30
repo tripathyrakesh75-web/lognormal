@@ -1,0 +1,10 @@
+\begin{tabular}{@{}p{0.60\textwidth}p{0.22\textwidth}r@{}}\toprule
+check & case & result\\\midrule
+FE solution versus $\delta_0\sum_e w_eX_e$, 20 elements, $2\times10^{4}$ lognormal samples ($\sigma=0.5$) & tip load / UDL / midspan load & 1.1e-10\\\addlinespace
+same, Gaussian moduli including non-positive values ($\sigma=0.4,\,0.5$; 10 elements) & cantilever, tip load & 2.6e-10\\\addlinespace
+$\Gamma(\theta)$, closed form \eqref{eq:gamma} versus adaptive double quadrature, $\theta\in[0.01,5]$ & cantilever, tip load & 2.7e-14\\\addlinespace
+$\E|U-V|$ for density $3(1-u)^2$ (quadrature) versus the coefficient $3/14$ of $-1/\theta$ in the exact large-$\theta$ series & cantilever, tip load & 3.1e-08\\\addlinespace
+closed-form moments $\E[D^k]$, $k\le3$, versus Gauss--Hermite quadrature ($70^3$ nodes, no sampling) & 3 elements, $\sigma=0.5$ & 1.2e-16\\\addlinespace
+energy fractions: $\min s_e$ / $|\sum s_e-1|$ / gradient of $D$ at $\mathbf X=\mathbf1$ versus $s_e$ (central differences) & 4 indeterminate beams, 20 elements & 2.0e-04 / 2e-16 / 5e-08\\\addlinespace
+smallest relative concavity gap in $\mathbf X$ / convexity gap in $\mathbf E$ / bound slack, $4000$ random pairs per beam & same & 7e-11 / 1e-04 / 2e-09\\
+\bottomrule\end{tabular}
